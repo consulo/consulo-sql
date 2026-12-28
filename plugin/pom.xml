@@ -124,7 +124,7 @@
         </dependency>
         <dependency>
             <groupId>consulo</groupId>
-            <artifactId>consulo-ide-impl</artifactId>
+            <artifactId>consulo-language-editor-ui-api</artifactId>
             <version>${project.version}</version>
             <scope>provided</scope>
         </dependency>
